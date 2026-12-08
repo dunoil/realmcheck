@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">RealmCheck logo</title>
+  <desc id="desc">An emerald shield with a white check mark on a dark background.</desc>
+  <rect width="1024" height="1024" rx="220" fill="#09090b"/>
+  <path d="M512 132 L776 238 V512 C776 690 668 818 512 892 C356 818 248 690 248 512 V238 Z" fill="#052e22" stroke="#10b981" stroke-width="42" stroke-linejoin="round"/>
+  <path d="M374 522 L478 626 L666 398" fill="none" stroke="#f4f4f5" stroke-width="72" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

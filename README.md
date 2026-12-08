@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/realmcheck-logo.png" alt="RealmCheck logo" width="120" />
+</p>
+
 # RealmCheck
 
 Read the source before you trust the realm.
@@ -9,18 +13,20 @@ source lines, plus a plain-English explanation of each finding and the fix
 pattern. Saving a report stores it on chain with its source hash, so
 anyone can re-run the audit and compare.
 
-## Status (27 Nov 2026)
+## Status (8 Dec 2026)
 
-M1 to M7 are done: rules, report realm, demo realms, UI, agent mode,
-demo video (local-chain cut), and the submission package. The Onyx
+Submitted to the Gnome Tavern Hackathon on DoraHacks as Build 53722,
+Under Review: https://dorahacks.io/build/53722. Demo video:
+https://www.youtube.com/watch?v=6ABqQwrAL44.
+
+M1 to M8 are done: rules, report realm, demo realms, UI, agent mode,
+demo video, submission package, and submission. The Onyx
 deploy is LIVE, verified 27 Nov 2026 18:06 WITA (10:06 UTC): all 7
 packages enabled on Onyx after the GPAO approval gate (see
 docs/ONYX-DEPLOY.md section 10), each byte-verified against the repo,
 and two reports stored on chain (report #1 vulnmint score 75, report
 #2 adminbackdoor score 37). The UI audits the demo realms live from
-Onyx, and the GitHub Pages site is live at the URL below. Remaining
-before submission: the Onyx demo video re-record, the YouTube upload
-(needs Duan's approval), and Duan's final approval to submit.
+Onyx, and the GitHub Pages site is live at the URL below.
 
 - Repo: https://github.com/dunoil/realmcheck (public, MIT)
 - Hackathon: Gnome Tavern Hackathon, DoraHacks,
