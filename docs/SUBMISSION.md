@@ -2,8 +2,8 @@
 
 Gnome Tavern Hackathon, DoraHacks, Gno.land, Onyx testnet.
 Drafted 27 Nov 2026. DO NOT submit until Duan gives explicit final
-approval (M8, 17 Dec; submit 18 Dec). Nothing in this file has been
-submitted or published.
+approval. The demo video was published on YouTube 8 Dec 2026 with
+Duan approval. The DoraHacks submission has not been sent.
 
 ## 1. Submission fields (drafted)
 
@@ -22,7 +22,7 @@ Where a field is marked TBD, the value does not exist yet.
 | Public repo URL | https://github.com/dunoil/realmcheck |
 | Deployment link (live testnet deployment) | https://onyx.testnets.gno.land/r/g1wt8ndw7u974eazjaxvfjw23w6xrw689cv0ueuu/realmcheck (LIVE, verified 27 Nov 2026; all 7 packages enabled, reports #1 and #2 stored on chain; see checklist item 4.) |
 | Live demo URL (web UI) | https://dunoil.github.io/realmcheck/ (LIVE since 27 Nov 2026 16:35 WITA; verified HTTP 200 and renders the app. Redeployed 27 Nov 2026 18:15 WITA after the post-deploy UI copy push: workflow run 45980432341, success in 30s, serves the updated UI with the deployed realm.) |
-| Demo video URL | TBD (not uploaded anywhere yet). The Onyx cut is ready: docs/demo-video/realmcheck-demo.mp4, 103.0s, 1920x1080, recorded 27 Nov 2026 against the live Onyx deploy, QA passed; the local-chain cut is kept as realmcheck-demo-local.mp4 (107s). Upload to YouTube needs Duan's explicit approval. Do not submit without it: a demo video is required. |
+| Demo video URL | https://www.youtube.com/watch?v=6ABqQwrAL44 (uploaded public 8 Dec 2026 on channel dunoil, handle @dunoill, duration 1:43, verified on the watch page). Source file: docs/demo-video/realmcheck-demo.mp4, 103.0s, 1920x1080, recorded 27 Nov 2026 against the live Onyx deploy, QA passed. |
 | Team | Solo. Builder: Duan, DoraHacks username dunoil. |
 | Tags (if the form asks) | Go, Blockchain, Smart Contracts, Layer 1, dApps, AI. These are the tags listed on the hackathon page. |
 
@@ -77,32 +77,27 @@ Status as of 27 Nov 2026.
 | --- | --- | --- |
 | 1 | Repo public | DONE. https://github.com/dunoil/realmcheck, public, MIT, main branch. |
 | 2 | README done | DONE. Full README in the repo root (M7): what it is, why it can only exist on Gno.land, architecture, all 8 rules with weights, demo ground truth, UI use, agent mode with the honest gnomcp note, deploy steps, judging map, links. |
-| 3 | Demo video done | DONE 27 Nov 2026 (Onyx cut): docs/demo-video/realmcheck-demo.mp4, 103.0s, 1920x1080, 29.99 fps, 8,335,311 bytes, Piper narration 155 wpm, -16.73 LUFS, true peak -1.32 dBTP, QA passed (11 frames checked, whisper transcript verified, every spoken number matches the on-chain reports). Shows a live audit of vulnmint on Onyx (score 75, RC-02 at line 41), the explain view, adminbackdoor live (score 37, 4 findings, "Live on Onyx" badge), and stored reports #1 and #2 on the Onyx Render page. The local-chain cut is kept as docs/demo-video/realmcheck-demo-local.mp4 (107s). NOT uploaded anywhere: YouTube upload needs Duan's approval. Confirmed on the live form 27 Nov 2026 18:45 WITA: no video length or size limit stated anywhere; the video is submitted by URL (YouTube, Vimeo, Loom, or a direct .mp4 link). |
+| 3 | Demo video done | DONE 27 Nov 2026 (Onyx cut): docs/demo-video/realmcheck-demo.mp4, 103.0s, 1920x1080, 29.99 fps, 8,335,311 bytes, Piper narration 155 wpm, -16.73 LUFS, true peak -1.32 dBTP, QA passed (11 frames checked, whisper transcript verified, every spoken number matches the on-chain reports). Shows a live audit of vulnmint on Onyx (score 75, RC-02 at line 41), the explain view, adminbackdoor live (score 37, 4 findings, "Live on Onyx" badge), and stored reports #1 and #2 on the Onyx Render page. The local-chain cut is kept as docs/demo-video/realmcheck-demo-local.mp4 (107s). Uploaded public 8 Dec 2026 with Duan approval: https://www.youtube.com/watch?v=6ABqQwrAL44. Confirmed on the live form 27 Nov 2026 18:45 WITA: no video length or size limit stated anywhere; the video is submitted by URL (YouTube, Vimeo, Loom, or a direct .mp4 link). |
 | 4 | Onyx deploy verified | DONE 27 Nov 2026 18:06 WITA (10:06 UTC). All 7 packages live on Onyx after the GPAO approval gate (first submit 17:15 WITA, all stored inert, 5 passed checks, 2 in review queue; enabled by 10:05 UTC, about 50 minutes after passing). Resume run re-verified all 7 byte-identical (re-add refused with PkgExistError, as designed) and stored test report #1 (vulnmint, score 75, RC-02 at line 41, tx OSWTRLJrmBFTN0o4mAygIgF4+vssHaI7P7WvpU3q1T8=, height 1448446). Report #2 (adminbackdoor, score 37, tx GrhQXkQ4N+8OvWqfj5zSArTy/ns+hdQSulpBdV1hVuk=, height 1448498) stored and verified the same day. Live paths: https://onyx.testnets.gno.land/r/g1wt8ndw7u974eazjaxvfjw23w6xrw689cv0ueuu/realmcheck and the five demo realms under the same namespace. Full record in docs/ONYX-DEPLOY.md sections 8 and 10. |
 | 5 | Name has no "Gno" prefix | DONE. The project is named RealmCheck. |
 | 6 | No mockups | DONE. Everything submitted is working code: rules, report realm, demo realms, UI, agent mode. No slides, no concept art, no mockup screens. |
 | 7 | GitHub Pages live | DONE 27 Nov 2026 16:35 WITA. Workflow file committed via the GitHub web UI (afa31bc), Pages source set to GitHub Actions, first workflow run succeeded, https://dunoil.github.io/realmcheck/ verified HTTP 200 and rendering the full UI. |
 | 8 | Post-deploy UI copy applied | DONE 27 Nov 2026. `VITE_REALMCHECK_REALM` set in `.github/workflows/pages.yml` and the `ui/src/lib/gnoRpc.js` default updated to the deployed realm; `ui/src/App.tsx` copy updated (live-on-Onyx badge and intro, demo cards audit live from the chain with the bundled sources as a labeled fallback only, save-on-chain enabled for demo reports, "After the M6 deploy" card deleted, `dunoil` paths replaced with the deployer namespace); `npm run build` passes, no stale wording remains in `ui/src/` (grep-verified), `bash scripts/e2e-local.sh` PASSED with the new default. |
 | 9 | Live form re-checked | DONE 27 Nov 2026 18:45 WITA (read-only browser check, nothing typed, nothing saved, no draft created). Form fields confirmed: organizer questions (wallet address optional at submission, country*, contact*, deployment link*, realm path*, new-vs-pre-existing*, KYC Yes/No*, teammates radio, Terms checkbox) and BUIDL form (Name*, Brief description*, Tags, Team Info, links incl. Video/GitHub/Website, Contact Info Telegram* + backup*, Description*); requires a GitHub/GitLab/Bitbucket link and a demo video via YouTube/Vimeo/Loom/direct .mp4 link. No video length or size limit stated anywhere on the page, in the Terms, or in the form; video is by URL only (no upload control seen). Prize $40,000 confirmed (upfront 1st $2,000, 2nd $1,000, 14x $500; retention up to $30,000 with criteria: mainnet live, monthly release, 50/100 unique addresses, 500/1,500 tx, 20/50 MAU, one other project imports, community 200/500, 2 updates/month, not guaranteed). Close 18 Dec 2026 01:00 UTC, judging 18-21 Dec, winners 21 Dec, KYC deadline 22 Dec, payout 23-24 Dec. Name rule stands (no "Gno" prefix). KYC winners-only at payout; nuance: Timeline says missing 22 Dec delays payout, Terms §5 says unclaimed after 30 days is forfeited; the form only asks the Yes/No capability question. Could not verify: character limits (no counter shown), new-vs-pre-existing dropdown options, file upload vs link for the video. |
-| 10 | Demo video URL in the form | TBD. Depends on item 3. |
+| 10 | Demo video URL in the form | READY. Use https://www.youtube.com/watch?v=6ABqQwrAL44 in the DoraHacks form. The form itself has not been submitted yet. |
 | 11 | Duan final approval | TBD. M8, 17 Dec. Submit 18 Dec only after his explicit approval for that specific submission. |
 | 12 | KYC | DEFERRED. KYC is required only for winners at payout (deadline 22 Dec). Do not do any KYC now. |
 | 13 | Live source-hash display matches stored hash | DONE 27 Nov 2026 18:50 WITA. Manual click-through found the live view hashed the display string (filename header + source) while stored reports hash the raw source file, so the same source showed two different SHA-256 prefixes (vulnmint live 3499e691... vs stored f8616d8b...). Fixed in ui/src/lib/gnoRpc.js (new sourceHashFor) and ui/src/App.tsx (both audit paths): the live hash is now sha256 of the audited bytes, matching the stored convention and the save flow. Verified: npm run build passes, scripts/e2e-local.sh PASSED (UI fetchRealmFiles hash f8616d8b... equals the stored hash; local adminbackdoor hash matches its stored report). Video re-record DONE 27 Nov 11:00 WITA (scenes s2, s4, s5a re-recorded, QA passed, docs/demo-video/work/qa-onyx-v2.log); the video now shows the new hashes. |
 
 ## 3. What is still TBD
 
-- **Demo video URL.** The Onyx cut is ready
+- **Demo video URL.** DONE 8 Dec 2026. The Onyx cut
   (docs/demo-video/realmcheck-demo.mp4, 103.0s, recorded 27 Nov 2026
-  against the live Onyx deploy, QA passed) but is not uploaded
-  anywhere. The upload needs Duan's explicit approval. Owner step
-  near submission: Duan's own voice is not required by the hackathon
-  rules as verified, but the video must show the product working.
-  NOTE 27 Nov 18:50 WITA: the source-hash display fix changed the
-  live hash shown in the vulnmint audit frame (was 3499e691..., now
-  f8616d8b...). DONE 27 Nov 11:00 WITA: scenes s2, s4, s5a
-  re-recorded against the fixed UI, QA passed
-  (docs/demo-video/work/qa-onyx-v2.log); the video now shows the
-  new hashes and is ready for upload once approved.
+  against the live Onyx deploy, QA passed) was uploaded public to
+  YouTube with Duan approval:
+  https://www.youtube.com/watch?v=6ABqQwrAL44. Channel dunoil,
+  handle @dunoill, duration 1:43, verified on the watch page.
+  The DoraHacks submission itself still needs Duan final approval.
 - **Onyx deploy verification.** DONE 27 Nov 2026 18:06 WITA
   (10:06 UTC): all 7 packages live on Onyx, byte-verified against
   the repo, test report #1 (vulnmint, score 75) and report #2
