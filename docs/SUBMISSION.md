@@ -1,9 +1,9 @@
 # RealmCheck: DoraHacks submission package (M7 draft)
 
 Gnome Tavern Hackathon, DoraHacks, Gno.land, Onyx testnet.
-Drafted 27 Nov 2026. DO NOT submit until Duan gives explicit final
-approval. The demo video was published on YouTube 8 Dec 2026 with
-Duan approval. The DoraHacks submission has not been sent.
+Drafted 27 Nov 2026. SUBMITTED 8 Dec 2026 with Duan approval as
+Build 53722, Under Review: https://dorahacks.io/build/53722.
+The demo video was published on YouTube 8 Dec 2026.
 
 ## 1. Submission fields (drafted)
 
@@ -43,7 +43,7 @@ rules (RC-01 to RC-08) produce the score: unrestricted mint, admin
 backdoor, missing caller checks, unbounded storage, unchecked funds,
 weak randomness, unchecked cross-realm calls, and unguarded state
 mutation. The score is deterministic: the same source always produces
-the same score. An LLM only explains findings, it never scores.
+the same score, with no LLM in the scoring path.
 
 Reports are stored on chain in the RealmCheck report realm, with the
 realm path, source hash, score, and findings, so anyone can load a
@@ -65,7 +65,7 @@ store, verify. The `gnomcp` path is the intended path and is stated as
 unverified on the build machine in the README; the verified path is
 `vm/qfile` plus `gnokey` plus node.
 
-Built by one person in three weeks, free only: Gno v1.8.0, a static
+Built solo with free tools only: Gno v1.8.0, a static
 React UI on GitHub Pages, Onyx testnet, no paid services.
 
 ## 2. Pre-submit checklist
@@ -84,8 +84,8 @@ Status as of 27 Nov 2026.
 | 7 | GitHub Pages live | DONE 27 Nov 2026 16:35 WITA. Workflow file committed via the GitHub web UI (afa31bc), Pages source set to GitHub Actions, first workflow run succeeded, https://dunoil.github.io/realmcheck/ verified HTTP 200 and rendering the full UI. |
 | 8 | Post-deploy UI copy applied | DONE 27 Nov 2026. `VITE_REALMCHECK_REALM` set in `.github/workflows/pages.yml` and the `ui/src/lib/gnoRpc.js` default updated to the deployed realm; `ui/src/App.tsx` copy updated (live-on-Onyx badge and intro, demo cards audit live from the chain with the bundled sources as a labeled fallback only, save-on-chain enabled for demo reports, "After the M6 deploy" card deleted, `dunoil` paths replaced with the deployer namespace); `npm run build` passes, no stale wording remains in `ui/src/` (grep-verified), `bash scripts/e2e-local.sh` PASSED with the new default. |
 | 9 | Live form re-checked | DONE 27 Nov 2026 18:45 WITA (read-only browser check, nothing typed, nothing saved, no draft created). Form fields confirmed: organizer questions (wallet address optional at submission, country*, contact*, deployment link*, realm path*, new-vs-pre-existing*, KYC Yes/No*, teammates radio, Terms checkbox) and BUIDL form (Name*, Brief description*, Tags, Team Info, links incl. Video/GitHub/Website, Contact Info Telegram* + backup*, Description*); requires a GitHub/GitLab/Bitbucket link and a demo video via YouTube/Vimeo/Loom/direct .mp4 link. No video length or size limit stated anywhere on the page, in the Terms, or in the form; video is by URL only (no upload control seen). Prize $40,000 confirmed (upfront 1st $2,000, 2nd $1,000, 14x $500; retention up to $30,000 with criteria: mainnet live, monthly release, 50/100 unique addresses, 500/1,500 tx, 20/50 MAU, one other project imports, community 200/500, 2 updates/month, not guaranteed). Close 18 Dec 2026 01:00 UTC, judging 18-21 Dec, winners 21 Dec, KYC deadline 22 Dec, payout 23-24 Dec. Name rule stands (no "Gno" prefix). KYC winners-only at payout; nuance: Timeline says missing 22 Dec delays payout, Terms §5 says unclaimed after 30 days is forfeited; the form only asks the Yes/No capability question. Could not verify: character limits (no counter shown), new-vs-pre-existing dropdown options, file upload vs link for the video. |
-| 10 | Demo video URL in the form | READY. Use https://www.youtube.com/watch?v=6ABqQwrAL44 in the DoraHacks form. The form itself has not been submitted yet. |
-| 11 | Duan final approval | TBD. M8, 17 Dec. Submit 18 Dec only after his explicit approval for that specific submission. |
+| 10 | Demo video URL in the form | DONE 8 Dec 2026. https://www.youtube.com/watch?v=6ABqQwrAL44 was entered in the DoraHacks form and shows on Build 53722. |
+| 11 | Duan final approval | DONE 8 Dec 2026. Duan approved submission, and RealmCheck was submitted as Build 53722, Under Review: https://dorahacks.io/build/53722. |
 | 12 | KYC | DEFERRED. KYC is required only for winners at payout (deadline 22 Dec). Do not do any KYC now. |
 | 13 | Live source-hash display matches stored hash | DONE 27 Nov 2026 18:50 WITA. Manual click-through found the live view hashed the display string (filename header + source) while stored reports hash the raw source file, so the same source showed two different SHA-256 prefixes (vulnmint live 3499e691... vs stored f8616d8b...). Fixed in ui/src/lib/gnoRpc.js (new sourceHashFor) and ui/src/App.tsx (both audit paths): the live hash is now sha256 of the audited bytes, matching the stored convention and the save flow. Verified: npm run build passes, scripts/e2e-local.sh PASSED (UI fetchRealmFiles hash f8616d8b... equals the stored hash; local adminbackdoor hash matches its stored report). Video re-record DONE 27 Nov 11:00 WITA (scenes s2, s4, s5a re-recorded, QA passed, docs/demo-video/work/qa-onyx-v2.log); the video now shows the new hashes. |
 
@@ -97,7 +97,7 @@ Status as of 27 Nov 2026.
   YouTube with Duan approval:
   https://www.youtube.com/watch?v=6ABqQwrAL44. Channel dunoil,
   handle @dunoill, duration 1:43, verified on the watch page.
-  The DoraHacks submission itself still needs Duan final approval.
+  Submitted to DoraHacks 8 Dec 2026 as Build 53722, Under Review.
 - **Onyx deploy verification.** DONE 27 Nov 2026 18:06 WITA
   (10:06 UTC): all 7 packages live on Onyx, byte-verified against
   the repo, test report #1 (vulnmint, score 75) and report #2
